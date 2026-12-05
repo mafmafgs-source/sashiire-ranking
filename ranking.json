@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04",
- "updatedAt": "2026-12-04T10:30:23.677Z",
+ "updated": "2026-12-05",
+ "updatedAt": "2026-12-05T02:45:19.942Z",
  "month": 12,
  "basis": "楽天市場の売れ筋ランキング（ジャンル別）から、個包装など差し入れ向きの条件に合う商品を自動で選び、楽天の順位のまま掲載。足りない枠は検索の売れ筋順で補う。毎日自動更新",
  "avoid": [
@@ -21,7 +21,7 @@
      "name": "ショーコラ＆パリトロ4個入 チョコレート 横浜 バニラビーンズ | チョコサンド チョコ 洋菓子 お菓子 高級 チョコレ",
      "code": "vanilla:10001278",
      "price": 1987,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vanilla/cabinet/500/wintergift/uu/pch4-r_uu.jpg?_ex=128x128",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vanilla/cabinet/500/wintergift/uu_en_p10/pch4-in_uu_p10.jpg?_ex=128x128",
      "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pjsxo.17r0lf0b.g00pjsxo.17r0m065/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvanilla%2Fpch4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvanilla%2Fi%2F10001278%2F&rafcid=wsc_i_is_a2e6ed6b-8f77-4418-8518-93200cda0076",
      "amazonUrl": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%B3%E3%83%A9%EF%BC%86%E3%83%91%E3%83%AA%E3%83%88%E3%83%AD4%E5%80%8B%E5%85%A5%20%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88%20%E6%A8%AA%E6%B5%9C&tag=hiroyukinak01-22",
      "reviewAvg": 4.57,
@@ -48,26 +48,26 @@
      "src": "search",
      "rankSrc": null,
      "rank": 2,
-     "mv": "up",
-     "mvN": 1
+     "mv": "same",
+     "mvN": 0
     },
     {
      "label": "ミンティア・タブレット",
      "note": "かさばらない気配り枠",
-     "name": "ミンティア+VOiCE レモンジンジャー 30粒×8個",
-     "code": "royal-net-tsuhan:10004231",
-     "price": 1688,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/royal-net-tsuhan/cabinet/06806770/imgrc0192880742.jpg?_ex=128x128",
-     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s2l2o.17r0lf54.g00s2l2o.17r0mc80/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froyal-net-tsuhan%2F152986-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froyal-net-tsuhan%2Fi%2F10004231%2F&rafcid=wsc_i_is_a2e6ed6b-8f77-4418-8518-93200cda0076",
-     "amazonUrl": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%2BVOiCE%20%E3%83%AC%E3%83%A2%E3%83%B3%E3%82%B8%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC&tag=hiroyukinak01-22",
-     "reviewAvg": 4.71,
-     "reviewCount": 38,
-     "shop": "ロイヤルネット通販",
+     "name": "アサヒグループ食品 ミンティア ブリーズ リフレッシュブルー 30粒 ×8個",
+     "code": "tigtig:10000627",
+     "price": 1880,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tigtig/cabinet/261205/2990-001614-w1.jpg?_ex=128x128",
+     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u0q0o.17r0l39a.g00u0q0o.17r0mffe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftigtig%2F2990-001614%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftigtig%2Fi%2F10000627%2F&rafcid=wsc_i_is_a2e6ed6b-8f77-4418-8518-93200cda0076",
+     "amazonUrl": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%B5%E3%83%92%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E9%A3%9F%E5%93%81%20%E3%83%9F%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%20%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA&tag=hiroyukinak01-22",
+     "reviewAvg": 4.78,
+     "reviewCount": 65,
+     "shop": "TIGTIG 楽天市場店",
      "src": "search",
      "rankSrc": null,
      "rank": 3,
-     "mv": "up",
-     "mvN": 1
+     "mv": "new",
+     "mvN": 0
     },
     {
      "label": "個包装チョコ",
@@ -84,7 +84,7 @@
      "src": "search",
      "rankSrc": null,
      "rank": 4,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -201,7 +201,7 @@
      "rankSrc": 153,
      "genre": 551169,
      "rank": 2,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -220,7 +220,7 @@
      "rankSrc": 352,
      "genre": 100939,
      "rank": 3,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -239,8 +239,26 @@
      "rankSrc": 375,
      "genre": 100938,
      "rank": 4,
-     "mv": "down",
-     "mvN": 2
+     "mv": "same",
+     "mvN": 0
+    },
+    {
+     "label": "あぶらとり紙",
+     "note": "撮影の合間のテカリ対策。かさばらない",
+     "name": "フェイスペーパー （あぶらとり紙）",
+     "code": "fancl-shop:10000226",
+     "price": 594,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3097-12.jpg?_ex=128x128",
+     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sms5o.17r0lc4a.g00sms5o.17r0m766/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3097-12%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10000226%2F&rafcid=wsc_i_is_a2e6ed6b-8f77-4418-8518-93200cda0076",
+     "amazonUrl": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC&tag=hiroyukinak01-22",
+     "reviewAvg": 4.77,
+     "reviewCount": 226,
+     "shop": "FANCL公式ショップ 楽天市場店",
+     "src": "search",
+     "rankSrc": null,
+     "rank": 5,
+     "mv": "new",
+     "mvN": 0
     },
     {
      "label": "蒸気でホットアイマスク",
@@ -256,9 +274,9 @@
      "shop": "miui",
      "src": "search",
      "rankSrc": null,
-     "rank": 5,
-     "mv": "up",
-     "mvN": 3
+     "rank": 6,
+     "mv": "down",
+     "mvN": 1
     },
     {
      "label": "リップクリーム（無香料）",
@@ -274,9 +292,9 @@
      "shop": "楽天24",
      "src": "search",
      "rankSrc": null,
-     "rank": 6,
-     "mv": "new",
-     "mvN": 0
+     "rank": 7,
+     "mv": "down",
+     "mvN": 1
     },
     {
      "label": "携帯ウェットティッシュ",
@@ -292,9 +310,9 @@
      "shop": "楽天24",
      "src": "search",
      "rankSrc": null,
-     "rank": 7,
-     "mv": "new",
-     "mvN": 0
+     "rank": 8,
+     "mv": "down",
+     "mvN": 1
     },
     {
      "label": "汗拭きシート（無香料）",
@@ -310,8 +328,8 @@
      "shop": "サンドラッグe-shop",
      "src": "search",
      "rankSrc": null,
-     "rank": 8,
-     "mv": "up",
+     "rank": 9,
+     "mv": "down",
      "mvN": 1
     },
     {
@@ -328,27 +346,9 @@
      "shop": "マツヨシ 楽天市場店",
      "src": "search",
      "rankSrc": null,
-     "rank": 9,
-     "mv": "up",
-     "mvN": 1
-    },
-    {
-     "label": "あぶらとり紙",
-     "note": "撮影の合間のテカリ対策。かさばらない",
-     "name": "コーセー コンビニック サファリ あぶらとり紙 150枚",
-     "code": "sundrug:10039134",
-     "price": 788,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sundrug/cabinet/48/4971710411461x3.jpg?_ex=128x128",
-     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qvyfo.17r0lba3.g00qvyfo.17r0me1d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4971710411461x3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsundrug%2Fi%2F10039134%2F&rafcid=wsc_i_is_a2e6ed6b-8f77-4418-8518-93200cda0076",
-     "amazonUrl": "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%BC%E3%82%BB%E3%83%BC%20%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B%E3%83%83%E3%82%AF%20%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AA&tag=hiroyukinak01-22",
-     "reviewAvg": 0,
-     "reviewCount": 0,
-     "shop": "サンドラッグe-shop",
-     "src": "search",
-     "rankSrc": null,
      "rank": 10,
-     "mv": "new",
-     "mvN": 0
+     "mv": "down",
+     "mvN": 1
     }
    ]
   }
