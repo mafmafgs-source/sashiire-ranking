@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08",
- "updatedAt": "2026-12-08T06:58:42.634Z",
+ "updated": "2026-12-09",
+ "updatedAt": "2026-12-09T05:18:41.165Z",
  "month": 12,
  "basis": "楽天市場の売れ筋ランキング（ジャンル別）から、個包装など差し入れ向きの条件に合う商品を自動で選び、楽天の順位のまま掲載。足りない枠は検索の売れ筋順で補う。毎日自動更新",
  "avoid": [
@@ -48,8 +48,8 @@
      "src": "search",
      "rankSrc": null,
      "rank": 2,
-     "mv": "up",
-     "mvN": 1
+     "mv": "same",
+     "mvN": 0
     },
     {
      "label": "個包装チョコ",
@@ -66,7 +66,7 @@
      "src": "search",
      "rankSrc": null,
      "rank": 3,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -84,8 +84,8 @@
      "src": "search",
      "rankSrc": null,
      "rank": 4,
-     "mv": "up",
-     "mvN": 1
+     "mv": "same",
+     "mvN": 0
     },
     {
      "label": "一口ようかん",
@@ -102,8 +102,8 @@
      "src": "search",
      "rankSrc": null,
      "rank": 5,
-     "mv": "up",
-     "mvN": 1
+     "mv": "same",
+     "mvN": 0
     },
     {
      "label": "個包装キャンディ",
@@ -120,8 +120,8 @@
      "src": "search",
      "rankSrc": null,
      "rank": 6,
-     "mv": "up",
-     "mvN": 1
+     "mv": "same",
+     "mvN": 0
     },
     {
      "label": "ミンティア・タブレット",
@@ -138,7 +138,7 @@
      "src": "search",
      "rankSrc": null,
      "rank": 7,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -239,8 +239,8 @@
      "rankSrc": 232,
      "genre": 100938,
      "rank": 4,
-     "mv": "up",
-     "mvN": 4
+     "mv": "same",
+     "mvN": 0
     },
     {
      "label": "蒸気でホットアイマスク",
@@ -258,7 +258,7 @@
      "rankSrc": 475,
      "genre": 100938,
      "rank": 5,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -277,7 +277,7 @@
      "rankSrc": 497,
      "genre": 215783,
      "rank": 6,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -296,7 +296,7 @@
      "rankSrc": 545,
      "genre": 100939,
      "rank": 7,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -315,7 +315,7 @@
      "rankSrc": 549,
      "genre": 215783,
      "rank": 8,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -334,7 +334,7 @@
      "rankSrc": 562,
      "genre": 215783,
      "rank": 9,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -352,7 +352,7 @@
      "src": "search",
      "rankSrc": null,
      "rank": 10,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     }
    ]
