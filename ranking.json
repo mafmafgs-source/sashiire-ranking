@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16",
- "updatedAt": "2026-12-16T09:25:17.037Z",
+ "updated": "2026-12-17",
+ "updatedAt": "2026-12-17T01:42:05.997Z",
  "month": 12,
  "basis": "楽天市場の売れ筋ランキング（ジャンル別）から、個包装など差し入れ向きの条件に合う商品を自動で選び、楽天の順位のまま掲載。足りない枠は検索の売れ筋順で補う。毎日自動更新",
  "avoid": [
@@ -52,24 +52,6 @@
      "mvN": 0
     },
     {
-     "label": "個包装おせんべい",
-     "note": "甘いものが苦手な人にも配れる",
-     "name": "味の民藝 12個 袋入.",
-     "code": "akebono:10000160",
-     "price": 972,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/akebono/cabinet/beika/azinomingei_fukuro/mingei12_600x600.jpg?_ex=128x128",
-     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pajbo.17r0lb3f.g00pajbo.17r0mb89/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakebono%2F226082%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakebono%2Fi%2F10000160%2F&rafcid=wsc_i_is_a2e6ed6b-8f77-4418-8518-93200cda0076",
-     "amazonUrl": "https://www.amazon.co.jp/s?k=%E5%91%B3%E3%81%AE%E6%B0%91%E8%97%9D%20%E8%A2%8B%E5%85%A5.&tag=hiroyukinak01-22",
-     "reviewAvg": 4.45,
-     "reviewCount": 31,
-     "shop": "銀座あけぼの",
-     "src": "search",
-     "rankSrc": null,
-     "rank": 3,
-     "mv": "same",
-     "mvN": 0
-    },
-    {
      "label": "個包装チョコ",
      "note": "冬の定番。夏は溶けるので外しています",
      "name": "お歳暮 冬ギフト スイーツ 内祝い プレッツェル ユーハイム チョコプレッツェル30個入り / ギフトセット お菓子 洋",
@@ -83,9 +65,9 @@
      "shop": "コードシーギフトセレクション",
      "src": "search",
      "rankSrc": null,
-     "rank": 4,
-     "mv": "same",
-     "mvN": 0
+     "rank": 3,
+     "mv": "up",
+     "mvN": 1
     },
     {
      "label": "個包装ラムネ",
@@ -101,25 +83,25 @@
      "shop": "おやつのへや 楽天市場店",
      "src": "search",
      "rankSrc": null,
-     "rank": 5,
-     "mv": "same",
-     "mvN": 0
+     "rank": 4,
+     "mv": "up",
+     "mvN": 1
     },
     {
-     "label": "一口ようかん",
-     "note": "常温で日持ち。手早くエネルギー補給",
-     "name": "保存用 一口羊羹 50g×10本 保存食 羊羹 ようかん 非常食 常温保存 備蓄 食料 和 スイーツ 一口サイズ おやつ",
-     "code": "wide02:10021837",
-     "price": 1598,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/wide02/cabinet/pn70000-30/79267-1.jpg?_ex=128x128",
-     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rhyqo.17r0l3c3.g00rhyqo.17r0m3e6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwide02%2F79267-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwide02%2Fi%2F10021837%2F&rafcid=wsc_i_is_a2e6ed6b-8f77-4418-8518-93200cda0076",
-     "amazonUrl": "https://www.amazon.co.jp/s?k=%E4%BF%9D%E5%AD%98%E7%94%A8%20%E4%B8%80%E5%8F%A3%E7%BE%8A%E7%BE%B9%20%E4%BF%9D%E5%AD%98%E9%A3%9F&tag=hiroyukinak01-22",
-     "reviewAvg": 4.8,
-     "reviewCount": 5,
-     "shop": "通販ライフ",
+     "label": "個包装おせんべい",
+     "note": "甘いものが苦手な人にも配れる",
+     "name": "えくぼ屋 ぐるめ探訪",
+     "code": "friend-gift:10048241",
+     "price": 1830,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/friend-gift/cabinet/product/imgrc0091919133.jpg?_ex=128x128",
+     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r41jo.17r0la69.g00r41jo.17r0mfc2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffriend-gift%2Fekuboya03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffriend-gift%2Fi%2F10048241%2F&rafcid=wsc_i_is_a2e6ed6b-8f77-4418-8518-93200cda0076",
+     "amazonUrl": "https://www.amazon.co.jp/s?k=%E3%81%88%E3%81%8F%E3%81%BC%E5%B1%8B%20%E3%81%90%E3%82%8B%E3%82%81%E6%8E%A2%E8%A8%AA&tag=hiroyukinak01-22",
+     "reviewAvg": 4.5,
+     "reviewCount": 2,
+     "shop": "暮らしのギフト 「Lumiere」",
      "src": "search",
      "rankSrc": null,
-     "rank": 6,
+     "rank": 5,
      "mv": "new",
      "mvN": 0
     },
@@ -137,9 +119,27 @@
      "shop": "フェスティバルプラザPLUS",
      "src": "search",
      "rankSrc": null,
-     "rank": 7,
-     "mv": "down",
+     "rank": 6,
+     "mv": "up",
      "mvN": 1
+    },
+    {
+     "label": "一口ようかん",
+     "note": "常温で日持ち。手早くエネルギー補給",
+     "name": "ひとくちミニ水ようかん 50個 個包装 | 和菓子 ようかん 羊羹 水ようかん 水羊羹 小倉 あんこ お徳用 大容量 得",
+     "code": "tennenlife:10001847",
+     "price": 1580,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tennenlife/cabinet/item/thumbnail1/sm00010715_00.jpg?_ex=128x128",
+     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/g00quwio.17r0lb92.g00quwio.17r0m666/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftennenlife%2F10715%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftennenlife%2Fi%2F10001847%2F&rafcid=wsc_i_is_a2e6ed6b-8f77-4418-8518-93200cda0076",
+     "amazonUrl": "https://www.amazon.co.jp/s?k=%E3%81%B2%E3%81%A8%E3%81%8F%E3%81%A1%E3%83%9F%E3%83%8B%E6%B0%B4%E3%82%88%E3%81%86%E3%81%8B%E3%82%93%20%E5%80%8B%E5%8C%85%E8%A3%85%20%E5%92%8C%E8%8F%93%E5%AD%90&tag=hiroyukinak01-22",
+     "reviewAvg": 4,
+     "reviewCount": 2,
+     "shop": "健康日和",
+     "src": "search",
+     "rankSrc": null,
+     "rank": 7,
+     "mv": "new",
+     "mvN": 0
     },
     {
      "label": "ミンティア・タブレット",
@@ -201,7 +201,7 @@
      "rankSrc": 78,
      "genre": 551169,
      "rank": 2,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -220,7 +220,7 @@
      "rankSrc": 379,
      "genre": 215783,
      "rank": 3,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -239,7 +239,7 @@
      "rankSrc": 393,
      "genre": 215783,
      "rank": 4,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
@@ -258,8 +258,8 @@
      "rankSrc": 533,
      "genre": 100938,
      "rank": 5,
-     "mv": "down",
-     "mvN": 1
+     "mv": "same",
+     "mvN": 0
     },
     {
      "label": "ハンドクリーム（無香料）",
@@ -277,8 +277,26 @@
      "rankSrc": 542,
      "genre": 100939,
      "rank": 6,
-     "mv": "down",
-     "mvN": 3
+     "mv": "same",
+     "mvN": 0
+    },
+    {
+     "label": "あぶらとり紙",
+     "note": "撮影の合間のテカリ対策。かさばらない",
+     "name": "フェイスペーパー （あぶらとり紙）",
+     "code": "fancl-shop:10000226",
+     "price": 594,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3097-12.jpg?_ex=128x128",
+     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sms5o.17r0lc4a.g00sms5o.17r0m766/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3097-12%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10000226%2F&rafcid=wsc_i_is_a2e6ed6b-8f77-4418-8518-93200cda0076",
+     "amazonUrl": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC&tag=hiroyukinak01-22",
+     "reviewAvg": 4.77,
+     "reviewCount": 226,
+     "shop": "FANCL公式ショップ 楽天市場店",
+     "src": "search",
+     "rankSrc": null,
+     "rank": 7,
+     "mv": "new",
+     "mvN": 0
     },
     {
      "label": "蒸気でホットアイマスク",
@@ -294,27 +312,9 @@
      "shop": "miui",
      "src": "search",
      "rankSrc": null,
-     "rank": 7,
-     "mv": "up",
-     "mvN": 1
-    },
-    {
-     "label": "あぶらとり紙",
-     "note": "撮影の合間のテカリ対策。かさばらない",
-     "name": "あぶらとり紙お試しセット あぶらとり紙 ふるや紙 工房直送 伝統工芸 金箔 職人 金沢土産 金沢 縁付金箔 ユネスコ無形",
-     "code": "goldleaf-sakuda:10002684",
-     "price": 1000,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/goldleaf-sakuda/cabinet/04807589/otokuoburatori.jpg?_ex=128x128",
-     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ra4so.17r0l7b2.g00ra4so.17r0m895/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgoldleaf-sakuda%2Fab-000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgoldleaf-sakuda%2Fi%2F10002684%2F&rafcid=wsc_i_is_a2e6ed6b-8f77-4418-8518-93200cda0076",
-     "amazonUrl": "https://www.amazon.co.jp/s?k=%E3%81%82%E3%81%B6%E3%82%89%E3%81%A8%E3%82%8A%E7%B4%99%E3%81%8A%E8%A9%A6%E3%81%97%E3%82%BB%E3%83%83%E3%83%88%20%E3%81%82%E3%81%B6%E3%82%89%E3%81%A8%E3%82%8A%E7%B4%99%20%E3%81%B5%E3%82%8B%E3%82%84%E7%B4%99&tag=hiroyukinak01-22",
-     "reviewAvg": 4.69,
-     "reviewCount": 16,
-     "shop": "金箔屋さくだ",
-     "src": "search",
-     "rankSrc": null,
      "rank": 8,
-     "mv": "new",
-     "mvN": 0
+     "mv": "down",
+     "mvN": 1
     },
     {
      "label": "リップクリーム（無香料）",
@@ -331,7 +331,7 @@
      "src": "search",
      "rankSrc": null,
      "rank": 9,
-     "mv": "new",
+     "mv": "same",
      "mvN": 0
     },
     {
